@@ -12,7 +12,7 @@ Private desktop meeting recorder and offline transcription app for Windows and A
 
 ## Downloads and current status
 
-Download the platform package from [Releases](../../releases). Build workflows publish a private preview release only after their compilation and checks succeed.
+Local Meeting Notes is a public preview with on-device transcription. Download the platform package from [Releases](../../releases). Build workflows publish preview releases only after compilation and checks succeed.
 
 | Platform | Package | Verification |
 | --- | --- | --- |
